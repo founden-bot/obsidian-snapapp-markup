@@ -2,6 +2,9 @@
 
 Annotate and irreversibly **Safe Redact** screenshots directly inside your Obsidian vault with numbered `1-2-3` steps, arrows, callouts, boxes, highlights, spotlight, and crop.
 
+
+![SnapApp Markup running inside Obsidian](https://raw.githubusercontent.com/founden-bot/obsidian-snapapp-markup/main/docs/obsidian-markup-dark.png)
+
 Built for local-first Obsidian vaults: **zero image uploads**, **zero telemetry**, **zero hidden `_originals` leak folders**, and **desktop + mobile support** (`isDesktopOnly: false`).
 
 - Homepage & direct download: [https://snapapp.im/obsidian](https://snapapp.im/obsidian)
