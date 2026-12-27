@@ -1,0 +1,181 @@
+.snapapp-markup-modal {
+  width: min(960px, 94vw);
+  max-width: 960px;
+}
+
+.snapapp-markup-modal .modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+.snapapp-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.snapapp-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.snapapp-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-normal, #e5e7eb);
+}
+
+.snapapp-pill {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--background-modifier-border, #334155);
+  background: var(--background-secondary, #1e293b);
+  color: var(--text-muted, #94a3b8);
+}
+
+.snapapp-pill.is-pro {
+  border-color: var(--interactive-accent, #2563eb);
+  color: var(--text-normal, #ffffff);
+}
+
+.snapapp-header-actions,
+.snapapp-footer,
+.snapapp-upgrade-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.snapapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid var(--background-modifier-border, #334155);
+  background: var(--background-secondary, #1e293b);
+  color: var(--text-normal, #e5e7eb);
+}
+
+.snapapp-btn.mod-cta {
+  background: var(--interactive-accent, #2563eb);
+  border-color: var(--interactive-accent, #2563eb);
+  color: #ffffff;
+}
+
+.snapapp-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.snapapp-hidden-input,
+.is-hidden {
+  display: none !important;
+}
+
+.snapapp-status {
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.45;
+  border: 1px solid var(--background-modifier-border, #334155);
+  background: var(--background-secondary, #1e293b);
+  color: var(--text-muted, #cbd5e1);
+}
+
+.snapapp-status.is-ok {
+  border-color: #16a34a;
+  color: var(--text-normal, #e5e7eb);
+}
+
+.snapapp-status.is-err {
+  border-color: #dc2626;
+  color: var(--text-normal, #e5e7eb);
+}
+
+.snapapp-dropzone {
+  border: 1.5px dashed var(--background-modifier-border, #475569);
+  border-radius: 12px;
+  padding: 36px 20px;
+  text-align: center;
+  cursor: pointer;
+  background: var(--background-secondary, #1e293b);
+}
+
+.snapapp-dropzone.is-over {
+  border-color: var(--interactive-accent, #2563eb);
+}
+
+.snapapp-drop-primary {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-normal, #f8fafc);
+}
+
+.snapapp-drop-sub {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: var(--text-muted, #94a3b8);
+}
+
+.snapapp-editor-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.snapapp-editor-host {
+  width: 100%;
+  min-height: 440px;
+  height: min(62vh, 560px);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--background-modifier-border, #334155);
+}
+
+.snapapp-upgrade {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--interactive-accent, #2563eb);
+  background: var(--background-secondary, #1e293b);
+}
+
+.snapapp-upgrade-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-normal, #f8fafc);
+}
+
+.snapapp-upgrade-copy,
+.snapapp-upgrade-price,
+.snapapp-code-row {
+  margin: 6px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-muted, #cbd5e1);
+}
+
+.snapapp-code {
+  font-family: var(--font-monospace, ui-monospace, monospace);
+  letter-spacing: 0.08em;
+  color: var(--text-normal, #f8fafc);
+}
+
+.snapapp-upgrade-actions {
+  margin-top: 10px;
+}
