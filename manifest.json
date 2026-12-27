@@ -1,0 +1,11 @@
+{
+  "id": "snapapp-markup",
+  "name": "SnapApp Markup",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Annotate screenshots with numbered steps, arrows, callouts, spotlight, crop, and pixel-destroying Safe Redact locally inside your vault.",
+  "author": "SnapApp",
+  "authorUrl": "https://snapapp.im/obsidian",
+  "fundingUrl": "https://snapapp.im/pricing",
+  "isDesktopOnly": false
+}
