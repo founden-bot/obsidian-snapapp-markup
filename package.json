@@ -1,0 +1,18 @@
+{
+  "name": "obsidian-snapapp-markup",
+  "version": "1.0.0",
+  "description": "Annotate screenshots with numbered steps, arrows, callouts, spotlight, crop, and pixel-destroying Safe Redact locally inside your vault.",
+  "main": "main.js",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --format=cjs --external:obsidian --target=es2020 --tree-shaking=true --outfile=main.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "snapapp-annotate": "^1.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0",
+    "obsidian": "latest",
+    "typescript": "^5.7.0"
+  }
+}
