@@ -28,3 +28,9 @@ Download `main.js`, `manifest.json`, and `styles.css` from the latest GitHub Rel
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+## Pro & Team Licenses (One-Time, Zero Renewals)
+
+- **Try in your browser first (zero upload):** [snapapp.im/docs-screenshots](https://snapapp.im/docs-screenshots)
+- **Solo Pro Lifetime:** $9.99 once through December 31 ($19.99 regular) at [snapapp.im/pricing](https://snapapp.im/pricing) (covers Mac, Windows, browser extensions, Obsidian, Webflow, and VS Code/Cursor).
+- **Team Lifetime Packs:** 5 people for $39.50 once ($79 regular), 10 for $69.50 once ($139 regular), or everyone at your company for $149.50 once ($299 regular) at [snapapp.im/teams](https://snapapp.im/teams).
